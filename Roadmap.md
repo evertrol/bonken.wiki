@@ -1,7 +1,7 @@
 # Roadmap
 
 - [x] 0.1 First working version [23-7-2017]
-- [ ] 0.2 Additional checks
+- [x] 0.2 Additional checks
      - disable/enable confirmation buttons on the fly
      - allow player name changes on the fly
      - verify that each player has played one plus game at least once
