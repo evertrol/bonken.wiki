@@ -13,3 +13,5 @@
     - show errors in red/emphasis
         - consider removing JavaScript alerts
 - [ ] 0.5 Refactor code to more class style
+    - Use plain ES2016
+    - Vue.js?
